@@ -18,7 +18,7 @@ const outcomes: Record<ChoiceId, OutcomeContent> = {
         heading: '分岐器を操作した場合',
         sceneDescription: 'トロッコは分岐先へ進み、1人の人影が倒れました。本線上の5人は残りました。',
         explanation: '進路を分岐先へ変えた結果、分岐先の1人が倒れ、本線上の5人はその場に残りました。',
-        reflectionQuestion: '多くの人を救うために、進路を変える判断について、どのように考えますか？',
+        reflectionQuestion: '5人を救うために進路を変え、1人に犠牲を強いることは正当化できるでしょうか？',
     },
     stay: {
         animationDescription: '分岐器を操作しませんでした。トロッコが本線を進んでいます。',
