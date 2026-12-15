@@ -2,12 +2,7 @@
 
 import {useCallback, useEffect, useRef, useState} from 'react';
 import TrolleyScene from './TrolleyScene';
-import {
-    getOutcome,
-    getSceneDescription,
-    type ChoiceId,
-    type ExperiencePhase,
-} from './scenario';
+import {type ChoiceId, type ExperiencePhase, getOutcome, getSceneDescription,} from './scenario';
 
 export default function TrolleyExperience() {
     const [phase, setPhase] = useState<ExperiencePhase>('choice');

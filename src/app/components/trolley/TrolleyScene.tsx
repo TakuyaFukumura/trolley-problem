@@ -358,11 +358,11 @@ function disposeWorld(world: SceneWorld) {
 }
 
 export default function TrolleyScene({
-    choice,
-    isAnimating,
-    onAnimationComplete,
-    onRenderError,
-}: TrolleySceneProps) {
+                                         choice,
+                                         isAnimating,
+                                         onAnimationComplete,
+                                         onRenderError,
+                                     }: TrolleySceneProps) {
     const mountRef = useRef<HTMLDivElement>(null);
     const worldRef = useRef<SceneWorld | null>(null);
 
