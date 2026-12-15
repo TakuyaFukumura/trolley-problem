@@ -1,26 +1,21 @@
 import type {Metadata} from "next";
 import "./globals.css";
-import {DarkModeProvider} from "./components/DarkModeProvider";
-import Header from "./components/Header";
-import React from "react";
+import type {ReactNode} from "react";
 
 export const metadata: Metadata = {
-    title: "基本Next.jsアプリ",
-    description: "SQLiteからメッセージを取得するシンプルなNext.jsアプリケーション",
+    title: "トロッコ問題 | 倫理的な問いを考える",
+    description: "選択に応じて場面が変化する、トロッコ問題の3D体験です。",
 };
 
 export default function RootLayout({
                                        children,
                                    }: Readonly<{
-    children: React.ReactNode;
+    children: ReactNode;
 }>) {
     return (
         <html lang="ja">
         <body className="antialiased">
-        <DarkModeProvider>
-            <Header/>
             {children}
-        </DarkModeProvider>
         </body>
         </html>
     );
