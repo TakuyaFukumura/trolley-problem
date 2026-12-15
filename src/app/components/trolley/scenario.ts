@@ -25,7 +25,7 @@ const outcomes: Record<ChoiceId, OutcomeContent> = {
         heading: '何もしなかった場合',
         sceneDescription: 'トロッコは本線を進み、5人の人影が倒れました。分岐先の1人は残りました。',
         explanation: '進路を変えなかった結果、本線上の5人が倒れ、分岐先の1人はその場に残りました。',
-        reflectionQuestion: '進路を変えることと、何もしないことの違いをどのように考えますか？',
+        reflectionQuestion: '何もしなければ5人が犠牲になると分かっていても、進路を変えないことは正当化できるでしょうか？',
     },
 };
 
