@@ -35,6 +35,7 @@ describe('TrolleyExperience', () => {
 
         expect(screen.getByRole('button', {name: '分岐器を操作する'})).toBeTruthy();
         expect(screen.getByRole('button', {name: '何もしない'})).toBeTruthy();
+        expect(screen.getByRole('group', {name: '選択肢'})).toBeTruthy();
         expect(screen.getByText(/本線上に5人、分岐先に1人/)).toBeTruthy();
     });
 
