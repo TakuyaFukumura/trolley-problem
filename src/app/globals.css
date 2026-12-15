@@ -104,6 +104,10 @@ button:focus-visible {
     display: flex;
     justify-content: center;
     gap: 12px;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
     pointer-events: none;
 }
 

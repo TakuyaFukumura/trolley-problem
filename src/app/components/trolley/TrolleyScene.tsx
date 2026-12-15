@@ -5,10 +5,10 @@ import * as THREE from 'three';
 import type {ChoiceId} from './scenario';
 
 interface TrolleySceneProps {
-    choice: ChoiceId | null;
-    isAnimating: boolean;
-    onAnimationComplete: () => void;
-    onRenderError: () => void;
+    readonly choice: ChoiceId | null;
+    readonly isAnimating: boolean;
+    readonly onAnimationComplete: () => void;
+    readonly onRenderError: () => void;
 }
 
 interface Person {
@@ -266,7 +266,7 @@ function buildWorld(renderer: THREE.WebGLRenderer): SceneWorld {
 
     const lever = createLever(scene);
     renderer.shadowMap.enabled = true;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.shadowMap.type = THREE.PCFShadowMap;
 
     return {
         scene,
@@ -445,7 +445,7 @@ export default function TrolleyScene({
             world.renderer.setAnimationLoop(null);
             disposeWorld(world);
             if (mount.contains(world.renderer.domElement)) {
-                mount.removeChild(world.renderer.domElement);
+                world.renderer.domElement.remove();
             }
             worldRef.current = null;
         };

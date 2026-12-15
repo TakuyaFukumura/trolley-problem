@@ -63,7 +63,7 @@ export default function TrolleyExperience() {
                         onRenderError={handleSceneUnavailable}
                     />
                     {phase !== 'result' && (
-                        <div className="choice-controls" role="group" aria-label="選択肢">
+                        <fieldset className="choice-controls" aria-label="選択肢">
                             <button
                                 type="button"
                                 className="choice-button choice-button-primary"
@@ -80,7 +80,7 @@ export default function TrolleyExperience() {
                             >
                                 何もしない
                             </button>
-                        </div>
+                        </fieldset>
                     )}
                 </div>
 
@@ -91,9 +91,9 @@ export default function TrolleyExperience() {
             </section>
 
             {sceneUnavailable && (
-                <p className="scene-fallback-notice" role="status">
+                <output className="scene-fallback-notice">
                     3Dシーンを表示できません。テキストの状況説明と選択肢で続けられます。
-                </p>
+                </output>
             )}
 
             {result && (
