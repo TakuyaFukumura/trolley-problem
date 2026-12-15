@@ -20,9 +20,8 @@ body {
 
 body {
     margin: 0;
-    background:
-        radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.88), transparent 58%),
-        #f2f1e9;
+    background: radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.88), transparent 58%),
+    #f2f1e9;
 }
 
 button {

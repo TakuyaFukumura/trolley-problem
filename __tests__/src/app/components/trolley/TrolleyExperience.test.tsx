@@ -7,10 +7,10 @@ jest.mock('@/app/components/trolley/TrolleyScene', () => {
     return {
         __esModule: true,
         default: ({
-            isAnimating,
-            onAnimationComplete,
-            onRenderError,
-        }: {
+                      isAnimating,
+                      onAnimationComplete,
+                      onRenderError,
+                  }: {
             isAnimating: boolean;
             onAnimationComplete: () => void;
             onRenderError: () => void;
